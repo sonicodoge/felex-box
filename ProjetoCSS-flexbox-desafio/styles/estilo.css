@@ -1,0 +1,77 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-image: url("../imagens/bg-2.jpg");
+    background-color: #ccc;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* ---------- HEADER ---------- */
+header {
+    padding: 20px;
+    text-align: center;
+    margin: 100px auto 40px;
+    color: white;
+    width: 90%;
+}
+
+.titulo {
+    text-transform: uppercase;
+    font-size: 56px;
+    margin: 0;
+}
+
+/* Sombra forte e visível para o texto */
+.saber {
+    background-color: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    font-size: 18px;
+    padding: 16px 20px;
+    display: inline-block;
+    border-bottom: 3px solid white;
+    /* sombra dupla para maior definição */
+    text-shadow:
+        2px 2px 2px rgba(0,0,0,0.9),
+        0 0 10px rgba(0,0,0,0.6);
+    margin-top: 12px;
+}
+
+/* ---------- CARDS ---------- */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    width: 900px;
+    max-width: 95%;
+    margin: 20px auto;
+    background: white;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.card {
+    width: 250px;
+    background-color: #efefef;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 180px; 
+    object-fit: cover; 
+    display: block;
+}
+
+.card p:hover {
+    background-color: #e6e6e6;
+    transform: scale(1.05);
+    cursor: pointer;
+}
